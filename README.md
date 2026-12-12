@@ -1,4 +1,4 @@
-# security-audit
+# security-audit 
 
 A coding-agent skill that turns your agent into a security auditor. It audits a whole codebase, reviews each change in CI against the result of that audit, and can go deeper with a six-phase workflow of isolated agents that reproduces findings in a sandbox.
 
